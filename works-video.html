@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video · 夏臻</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css?v=17" />
+</head>
+<body>
+
+  <nav class="nav">
+    <a class="nav-logo" href="index.html">夏臻 · 个人作品集</a>
+    <button class="nav-burger" aria-label="菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu">
+      <li><a href="works-aigc.html">AIGC</a></li>
+      <li><a href="works-video.html">Video</a></li>
+      <li><a href="works-image.html">Image</a></li>
+      <li><a href="works-text.html">Article</a></li>
+      <li><a href="index.html#contact">Contact me</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-header">
+    <h1 class="page-title">Video</h1>
+    <span class="page-count" id="work-count"></span>
+  </div>
+
+  <div class="gallery" id="gallery"></div>
+
+  <footer class="footer">@夏臻 · 个人作品集</footer>
+
+  <div class="modal-backdrop" id="modal">
+    <div class="modal-nav prev"><button id="modal-prev" onclick="modalPrev()">←</button></div>
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div id="modal-body"></div>
+      <div class="modal-title" id="modal-title"></div>
+    </div>
+    <div class="modal-nav next"><button id="modal-next" onclick="modalNext()">→</button></div>
+  </div>
+
+  <script src="js/data.js?v=17"></script>
+  <script src="js/main.js?v=17"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      buildGallery('gallery', WORKS.video);
+    });
+  </script>
+</body>
+</html>

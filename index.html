@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>夏臻 · 个人作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css?v=17" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <a class="nav-logo" href="index.html">夏臻 · 个人作品集</a>
+    <button class="nav-burger" aria-label="菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu">
+      <li><a href="works-aigc.html">AIGC</a></li>
+      <li><a href="works-video.html">Video</a></li>
+      <li><a href="works-image.html">Image</a></li>
+      <li><a href="works-text.html">Article</a></li>
+      <li><a href="#contact">Contact me</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Carousel -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="carousel-counter" id="carousel-counter">01 / 07</div>
+    <div class="carousel-wrapper">
+      <div class="carousel-track" id="carousel-track"></div>
+    </div>
+    <div class="carousel-controls">
+      <button class="carousel-btn" id="btn-prev" aria-label="上一个">←</button>
+      <div class="carousel-dots" id="carousel-dots"></div>
+      <button class="carousel-btn" id="btn-next" aria-label="下一个">→</button>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact-section" id="contact">
+    <h2 class="contact-title">Contact me</h2>
+    <div class="contact-body">
+      <div class="contact-items">
+        <div class="contact-item">
+          <span class="contact-label">邮箱</span>
+          <span class="contact-value">xz563611@163.com</span>
+          <span class="contact-copy" data-copy="xz563611@163.com">点击复制</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">手机</span>
+          <span class="contact-value">17783463206</span>
+          <span class="contact-copy" data-copy="17783463206">点击复制</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">微信</span>
+          <span class="contact-value">xz986387492</span>
+          <span class="contact-copy" data-copy="xz986387492">点击复制</span>
+        </div>
+      </div>
+      <div class="contact-qr">
+        <img src="assets/wechat-qr.jpg" alt="微信二维码" />
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">@夏臻 · 个人作品集</footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modal">
+    <div class="modal-nav prev"><button id="modal-prev" onclick="modalPrev()">←</button></div>
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div id="modal-body"></div>
+      <div class="modal-title" id="modal-title"></div>
+    </div>
+    <div class="modal-nav next"><button id="modal-next" onclick="modalNext()">→</button></div>
+  </div>
+
+  <script src="js/data.js?v=17"></script>
+  <script src="js/main.js?v=17"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      buildCarousel(FEATURED);
+    });
+  </script>
+</body>
+</html>

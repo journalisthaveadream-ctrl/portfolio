@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8" /><title>Cover Test</title>
+<style>
+body { background: #0c0c0c; color: #fff; font-family: sans-serif; padding: 20px; }
+img { max-width: 300px; border-radius: 10px; margin: 10px; }
+.test { margin: 20px 0; }
+</style>
+</head>
+<body>
+<h1>Cover Image Test</h1>
+<div class="test">
+  <h3>JS data.js - FEATURED covers:</h3>
+  <div id="featured"></div>
+</div>
+<div class="test">
+  <h3>Direct img tag test:</h3>
+  <img src="assets/works/aigc/cover-1.jpg" alt="cover-1" />
+  <img src="assets/works/aigc/cover-2.jpg" alt="cover-2" />
+</div>
+<div class="test">
+  <h3>Video test:</h3>
+  <video controls width="400">
+    <source src="assets/works/aigc/dreamsprite.mov" type="video/quicktime" />
+  </video>
+</div>
+<script src="js/data.js?v=17"></script>
+<script>
+var html = '';
+FEATURED.forEach(function(item, i) {
+  html += '<p>' + i + ': ' + item.title + ' | cover: ' + (item.cover || 'null');
+  if (item.cover) html += ' <img src="' + item.cover + '" width="100" />';
+  html += '</p>';
+});
+document.getElementById('featured').innerHTML = html;
+</script>
+</body>
+</html>
