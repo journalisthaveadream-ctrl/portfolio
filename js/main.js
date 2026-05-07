@@ -116,7 +116,6 @@ function closeModal() {
 }
 
 function mimeForSrc(src) {
-  if (src.endsWith('.mov')) return 'video/quicktime';
   if (src.endsWith('.mp4')) return 'video/mp4';
   if (src.endsWith('.webm')) return 'video/webm';
   return 'video/mp4';
